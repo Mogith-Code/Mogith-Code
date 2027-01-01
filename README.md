@@ -1,47 +1,39 @@
-<div align="center">
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/3d/hero_d-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/hero_l-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/3d/hero_d.webp"><img src="assets/3d/hero_l.webp" alt="Mogith Chandrakumar, Software Engineering Undergraduate. Mobile and web apps, and their design" width="100%"></picture>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/hero-still.webp"><img src="assets/3d/hero.webp" alt="Mogith Chandrakumar in 3D letters, with six app projects circling around the name" width="100%"></picture>
+I'm a software engineering undergraduate at Sabaragamuwa University of Sri Lanka and team lead of **Creonyx**. I build mobile and web apps and design their interfaces. I'm looking for a software engineering internship.
 
-<h3>I build mobile and web apps, and the designs behind them.</h3>
-
-Software Engineering undergraduate at Sabaragamuwa University of Sri Lanka<br>
-Team lead of <b>Creonyx</b>
-
+<a href="mailto:mogithwork@gmail.com?subject=Hello%20Mogith"><kbd>&nbsp;Email&nbsp;</kbd></a>
+<a href="https://www.linkedin.com/in/mogith-chandrakumar/"><kbd>&nbsp;LinkedIn&nbsp;</kbd></a>
 <a href="#projects"><kbd>&nbsp;Projects&nbsp;</kbd></a>
-<a href="#tools-i-use"><kbd>&nbsp;Tools&nbsp;</kbd></a>
+<a href="#skills"><kbd>&nbsp;Skills&nbsp;</kbd></a>
 <a href="#awards"><kbd>&nbsp;Awards&nbsp;</kbd></a>
-<a href="#say-hello"><kbd>&nbsp;Contact&nbsp;</kbd></a>
-
-</div>
 
 ## Projects
-
-Click a scene to open its code.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Mogith-Code/SynRide"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/syncride-still.webp"><img src="assets/3d/syncride.webp" alt="A 3D bus drives past the SyncRide app to its stop" width="100%"></picture></a>
+<a href="https://github.com/Mogith-Code/SynRide"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/3d/syncride_d-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/syncride_l-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/3d/syncride_d.webp"><img src="assets/3d/syncride_l.webp" alt="SyncRide dashboard on a laptop beside the passenger app" width="100%"></picture></a>
 <h3><a href="https://github.com/Mogith-Code/SynRide">SyncRide</a></h3>
-<p>Shows where your bus is and how full it is, using the tickets already being sold.</p>
-<p><sub>Flutter · three apps in one</sub><br><sub><b>IEEE INSL 2026 quarter-finalist</b></sub></p>
+<p>Live bus tracking and crowd levels, worked out from the tickets already being sold.</p>
+<p><sub>Flutter</sub><br><sub><b>IEEE INSL 2026 quarter-finalist</b></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Mogith-Code/Telecom-fix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/telecom-still.webp"><img src="assets/3d/telecom.webp" alt="A 3D phone mast sending out signal rings beside the Telecom-Fix app" width="100%"></picture></a>
+<a href="https://github.com/Mogith-Code/Telecom-fix"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/3d/telecom_d-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/telecom_l-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/3d/telecom_d.webp"><img src="assets/3d/telecom_l.webp" alt="Telecom-Fix analytics on a laptop beside the customer app" width="100%"></picture></a>
 <h3><a href="https://github.com/Mogith-Code/Telecom-fix">Telecom-Fix</a></h3>
-<p>Finds mobile service problems and gets them to the right engineer.</p>
+<p>Finds mobile service problems and sends them to the right engineer.</p>
 <p><sub>React · React Native · Firebase</sub><br><sub><b>CodeArena'26 finalist</b></sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Mogith-Code/Smart_Q"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/smartq-still.webp"><img src="assets/3d/smartq.webp" alt="A 3D queue of people moves up to a counter beside the SmartQ app" width="100%"></picture></a>
+<a href="https://github.com/Mogith-Code/Smart_Q"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/3d/smartq_d-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/smartq_l-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/3d/smartq_d.webp"><img src="assets/3d/smartq_l.webp" alt="SmartQ app on a phone" width="100%"></picture></a>
 <h3><a href="https://github.com/Mogith-Code/Smart_Q">SmartQ</a></h3>
 <p>Join a queue from your phone and see how long you will wait.</p>
 <p><sub>Flutter · React · FastAPI · Redis</sub><br><sub><b>Outstanding UI/UX Design Award, Code with WIE 2026</b></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Mogith-Code/SmartGN-Digital-GN-Service-Management-System"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/smartgn-still.webp"><img src="assets/3d/smartgn.webp" alt="A 3D document travels between village houses beside the SmartGN banner" width="100%"></picture></a>
+<a href="https://github.com/Mogith-Code/SmartGN-Digital-GN-Service-Management-System"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/3d/smartgn_d-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/smartgn_l-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/3d/smartgn_d.webp"><img src="assets/3d/smartgn_l.webp" alt="SmartGN website on a laptop" width="100%"></picture></a>
 <h3><a href="https://github.com/Mogith-Code/SmartGN-Digital-GN-Service-Management-System">SmartGN</a></h3>
 <p>Brings Grama Niladhari office services online for citizens.</p>
 <p><sub>React · Node.js · MySQL</sub><br><sub><b><a href="https://smartgn-digital-gn-service-management-shup.onrender.com">Live site</a></b></sub></p>
@@ -49,13 +41,13 @@ Click a scene to open its code.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Mogith-Code/BrAInBox_Mobile"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/brainbox-still.webp"><img src="assets/3d/brainbox.webp" alt="A turning 3D DNA helix beside the BrAInBox study app" width="100%"></picture></a>
+<a href="https://github.com/Mogith-Code/BrAInBox_Mobile"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/3d/brainbox_d-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/brainbox_l-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/3d/brainbox_d.webp"><img src="assets/3d/brainbox_l.webp" alt="Two phones showing the BrAInBox study app" width="100%"></picture></a>
 <h3><a href="https://github.com/Mogith-Code/BrAInBox_Mobile">BrAInBox</a></h3>
-<p>An AI study app for A/L Biology students, with notes, practice and feedback.</p>
+<p>AI study app for A/L Biology students, with notes, practice and feedback.</p>
 <p><sub>Flutter · FastAPI · PostgreSQL · Gemini</sub><br><sub><b><a href="https://github.com/Mogith-Code/BrAInBox_Backend">Backend code</a></b></sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Mogith-Code/AgriNex"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/agrinex-still.webp"><img src="assets/3d/agrinex.webp" alt="Water drops fall on a 3D plant beside a field sensor and the AgriNex app" width="100%"></picture></a>
+<a href="https://github.com/Mogith-Code/AgriNex"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/3d/agrinex_d-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/agrinex_l-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/3d/agrinex_d.webp"><img src="assets/3d/agrinex_l.webp" alt="AgriNex app beside a photo of its field device" width="100%"></picture></a>
 <h3><a href="https://github.com/Mogith-Code/AgriNex">AgriNex</a></h3>
 <p>Crop advice, watering and leaf checks for farmers, with an ESP32 field device.</p>
 <p><sub>Flutter · FastAPI · Firebase · ESP32</sub><br><sub><b>Made for INNOVA</b></sub></p>
@@ -76,15 +68,15 @@ Click a scene to open its code.
 
 </details>
 
-## Tools I use
+## Skills
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/keys-still.webp"><img src="assets/3d/keys.webp" alt="A 3D keyboard with keys pressing in a wave: Flutter, Dart, React, TypeScript, JavaScript, HTML, CSS, Python, FastAPI, Node.js, Express, Firebase, Docker, PostgreSQL, MySQL, Redis, Figma, Canva, Power BI and Git" width="100%"></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/3d/keys_d-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/keys_l-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/3d/keys_d.webp"><img src="assets/3d/keys_l.webp" alt="A keyboard with one tool on each key: Flutter, Dart, React, TypeScript, JavaScript, HTML, CSS, Python, FastAPI, Node.js, Express, Firebase, Docker, PostgreSQL, MySQL, Redis, Figma, Canva, Power BI and Git" width="100%"></picture>
 
 <details>
-<summary><b>What I use them for</b></summary>
+<summary><b>Skills by area</b></summary>
 <br>
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Mobile** | Flutter, Dart, React Native |
 | **Web** | React, TypeScript, JavaScript, HTML, CSS |
@@ -98,7 +90,7 @@ Click a scene to open its code.
 
 <table>
 <tr>
-<td width="42%"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/trophy-still.webp"><img src="assets/3d/trophy.webp" alt="A gold 3D trophy turning under falling confetti" width="100%"></picture></td>
+<td width="36%"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/3d/trophy_d-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/trophy_l-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/3d/trophy_d.webp"><img src="assets/3d/trophy_l.webp" alt="A gold trophy turning slowly" width="100%"></picture></td>
 <td valign="middle">
 
 **1st Runner-Up, UI/UX**<br>NEXUS 2026, for REPLATE
@@ -119,18 +111,8 @@ Click a scene to open its code.
 
 <sub>All won with Team Creonyx.</sub>
 
-## Say hello
+## Contact
 
-<a href="mailto:mogithwork@gmail.com?subject=Hello%20Mogith"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/hello-still.webp"><img src="assets/3d/hello.webp" alt="A 3D envelope opens beside the words Say hello. Click to send me an email" width="100%"></picture></a>
+**[mogithwork@gmail.com](mailto:mogithwork@gmail.com?subject=Hello%20Mogith)**
 
-<div align="center">
-
-I'm looking for a software engineering internship.
-
-<b><a href="mailto:mogithwork@gmail.com?subject=Hello%20Mogith">mogithwork@gmail.com</a></b> ·
-<a href="https://www.linkedin.com/in/mogith-chandrakumar/">LinkedIn</a> ·
-<a href="https://www.hackerrank.com/profile/mojithkumar04">HackerRank</a> ·
-<a href="https://leetcode.com/u/Mogith_Hack/">LeetCode</a> ·
-<a href="https://www.sololearn.com/profile/34503905/">SoloLearn</a>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/mogith-chandrakumar/) · [HackerRank](https://www.hackerrank.com/profile/mojithkumar04) · [LeetCode](https://leetcode.com/u/Mogith_Hack/) · [SoloLearn](https://www.sololearn.com/profile/34503905/)
