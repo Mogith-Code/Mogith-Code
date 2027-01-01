@@ -2,6 +2,7 @@
 
 I'm a software engineering undergraduate at Sabaragamuwa University of Sri Lanka and team lead of **Creonyx**. I build mobile and web apps and design their interfaces. I'm looking for a software engineering internship.
 
+<a href="https://github.com/Mogith-Code/Mogith-Code/blob/main/Mogith-Chandrakumar-CV.pdf"><kbd>&nbsp;CV&nbsp;</kbd></a>
 <a href="mailto:mogithwork@gmail.com?subject=Hello%20Mogith"><kbd>&nbsp;Email&nbsp;</kbd></a>
 <a href="https://www.linkedin.com/in/mogith-chandrakumar/"><kbd>&nbsp;LinkedIn&nbsp;</kbd></a>
 <a href="#projects"><kbd>&nbsp;Projects&nbsp;</kbd></a>
@@ -135,4 +136,4 @@ I'm a software engineering undergraduate at Sabaragamuwa University of Sri Lanka
 
 **[mogithwork@gmail.com](mailto:mogithwork@gmail.com?subject=Hello%20Mogith)**
 
-[LinkedIn](https://www.linkedin.com/in/mogith-chandrakumar/) · [HackerRank](https://www.hackerrank.com/profile/mojithkumar04) · [LeetCode](https://leetcode.com/u/Mogith_Hack/) · [SoloLearn](https://www.sololearn.com/profile/34503905/)
+[CV](https://github.com/Mogith-Code/Mogith-Code/blob/main/Mogith-Chandrakumar-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mogith-chandrakumar/) · [HackerRank](https://www.hackerrank.com/profile/mojithkumar04) · [LeetCode](https://leetcode.com/u/Mogith_Hack/) · [SoloLearn](https://www.sololearn.com/profile/34503905/)
