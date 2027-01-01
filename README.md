@@ -30,7 +30,7 @@ Click a scene to open its code.
 <a href="https://github.com/Mogith-Code/Telecom-fix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/telecom-still.webp"><img src="assets/3d/telecom.webp" alt="A 3D phone mast sending out signal rings beside the Telecom-Fix app" width="100%"></picture></a>
 <h3><a href="https://github.com/Mogith-Code/Telecom-fix">Telecom-Fix</a></h3>
 <p>Finds mobile service problems and gets them to the right engineer.</p>
-<p><sub>Flutter · React · Firebase</sub><br><sub><b>CodeArena'26 finalist</b></sub></p>
+<p><sub>React · React Native · Firebase</sub><br><sub><b>CodeArena'26 finalist</b></sub></p>
 </td>
 </tr>
 <tr>
@@ -72,7 +72,7 @@ Click a scene to open its code.
 | [VRUKSHA](https://github.com/Mogith-Code/vruksha) | Website for a Leo Club tree planting project ([live](https://vruksha-susl.netlify.app)) |
 | [TeleGuard](https://github.com/Mogith-Code/TeleGuard) | Telecom complaint and outage desk with five portals |
 | [Calculator](https://github.com/Mogith-Code/Calculator) | Scientific calculator in plain JavaScript |
-| [Portfolio](https://github.com/Mogith-Code/Portfolio) | My first portfolio page |
+| [Portfolio](https://github.com/Mogith-Code/Portfolio) | My portfolio as a turning 3D cube |
 
 </details>
 
@@ -86,7 +86,7 @@ Click a scene to open its code.
 
 | | |
 | --- | --- |
-| **Mobile** | Flutter, Dart |
+| **Mobile** | Flutter, Dart, React Native |
 | **Web** | React, TypeScript, JavaScript, HTML, CSS |
 | **Backend** | Python, FastAPI, Node.js, Express |
 | **Data and cloud** | PostgreSQL, MySQL, Redis, Firebase, Docker |
