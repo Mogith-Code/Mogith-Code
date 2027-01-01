@@ -1,129 +1,136 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" alt="Terminal introducing Mogith Chandrakumar, Software Engineering student at Sabaragamuwa University of Sri Lanka" width="720"></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/hero-still.webp"><img src="assets/3d/hero.webp" alt="Mogith Chandrakumar in 3D letters, with six app projects circling around the name" width="100%"></picture>
 
-<br><br>
+<h3>I build mobile and web apps, and the designs behind them.</h3>
 
-<a href="#try-my-terminal"><kbd>&nbsp;Terminal&nbsp;</kbd></a>
-<a href="#skills-explorer"><kbd>&nbsp;Skills&nbsp;</kbd></a>
-<a href="#currently-learning"><kbd>&nbsp;Learning&nbsp;</kbd></a>
-<a href="#connect-with-me"><kbd>&nbsp;Connect&nbsp;</kbd></a>
+Software Engineering undergraduate at Sabaragamuwa University of Sri Lanka<br>
+Team lead of <b>Creonyx</b>
 
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Mogith-Code&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+<a href="#projects"><kbd>&nbsp;Projects&nbsp;</kbd></a>
+<a href="#tools-i-use"><kbd>&nbsp;Tools&nbsp;</kbd></a>
+<a href="#awards"><kbd>&nbsp;Awards&nbsp;</kbd></a>
+<a href="#say-hello"><kbd>&nbsp;Contact&nbsp;</kbd></a>
 
 </div>
 
-## Try my terminal
+## Projects
 
-Click a command to run it.
+Click a scene to open its code.
 
-<details open>
-<summary><code>$ whoami</code></summary>
-<pre>Mogith Chandrakumar
-Software Engineering student
-Passionate about coding and AI</pre>
-</details>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Mogith-Code/SynRide"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/syncride-still.webp"><img src="assets/3d/syncride.webp" alt="A 3D bus drives past the SyncRide app to its stop" width="100%"></picture></a>
+<h3><a href="https://github.com/Mogith-Code/SynRide">SyncRide</a></h3>
+<p>Shows where your bus is and how full it is, using the tickets already being sold.</p>
+<p><sub>Flutter · three apps in one</sub><br><sub><b>IEEE INSL 2026 quarter-finalist</b></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Mogith-Code/Telecom-fix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/telecom-still.webp"><img src="assets/3d/telecom.webp" alt="A 3D phone mast sending out signal rings beside the Telecom-Fix app" width="100%"></picture></a>
+<h3><a href="https://github.com/Mogith-Code/Telecom-fix">Telecom-Fix</a></h3>
+<p>Finds mobile service problems and gets them to the right engineer.</p>
+<p><sub>Flutter · React · Firebase</sub><br><sub><b>CodeArena'26 finalist</b></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Mogith-Code/Smart_Q"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/smartq-still.webp"><img src="assets/3d/smartq.webp" alt="A 3D queue of people moves up to a counter beside the SmartQ app" width="100%"></picture></a>
+<h3><a href="https://github.com/Mogith-Code/Smart_Q">SmartQ</a></h3>
+<p>Join a queue from your phone and see how long you will wait.</p>
+<p><sub>Flutter · React · FastAPI · Redis</sub><br><sub><b>Outstanding UI/UX Design Award, Code with WIE 2026</b></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Mogith-Code/SmartGN-Digital-GN-Service-Management-System"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/smartgn-still.webp"><img src="assets/3d/smartgn.webp" alt="A 3D document travels between village houses beside the SmartGN banner" width="100%"></picture></a>
+<h3><a href="https://github.com/Mogith-Code/SmartGN-Digital-GN-Service-Management-System">SmartGN</a></h3>
+<p>Brings Grama Niladhari office services online for citizens.</p>
+<p><sub>React · Node.js · MySQL</sub><br><sub><b><a href="https://smartgn-digital-gn-service-management-shup.onrender.com">Live site</a></b></sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Mogith-Code/BrAInBox_Mobile"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/brainbox-still.webp"><img src="assets/3d/brainbox.webp" alt="A turning 3D DNA helix beside the BrAInBox study app" width="100%"></picture></a>
+<h3><a href="https://github.com/Mogith-Code/BrAInBox_Mobile">BrAInBox</a></h3>
+<p>An AI study app for A/L Biology students, with notes, practice and feedback.</p>
+<p><sub>Flutter · FastAPI · PostgreSQL · Gemini</sub><br><sub><b><a href="https://github.com/Mogith-Code/BrAInBox_Backend">Backend code</a></b></sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Mogith-Code/AgriNex"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/agrinex-still.webp"><img src="assets/3d/agrinex.webp" alt="Water drops fall on a 3D plant beside a field sensor and the AgriNex app" width="100%"></picture></a>
+<h3><a href="https://github.com/Mogith-Code/AgriNex">AgriNex</a></h3>
+<p>Crop advice, watering and leaf checks for farmers, with an ESP32 field device.</p>
+<p><sub>Flutter · FastAPI · Firebase · ESP32</sub><br><sub><b>Made for INNOVA</b></sub></p>
+</td>
+</tr>
+</table>
 
 <details>
-<summary><code>$ cat education.txt</code></summary>
-<pre>Software Engineering
-Sabaragamuwa University of Sri Lanka</pre>
-</details>
-
-<details>
-<summary><code>$ cat stack.txt</code></summary>
-<pre>Skilled in:
-  HTML, CSS, JavaScript
-
-Learning:
-  Python, Flask, PHP, Web Development
-
-Basic knowledge:
-  Java</pre>
-</details>
-
-<details>
-<summary><code>$ ./say-hello.sh</code></summary>
-<pre>Opening a line to Mogith...
-
-<a href="mailto:mogith2002@gmail.com?subject=Hello%20Mogith">Send an email</a>  |  <a href="http://www.linkedin.com/in/mogith-chandrakumar">Message on LinkedIn</a></pre>
-</details>
-
-## Skills explorer
-
-Open a category, hover over an icon to see its name, or click it to visit the official docs.
-
-<details open>
-<summary><b>Programming Languages</b> (7)</summary>
+<summary><b>More projects</b></summary>
 <br>
-<p>
-  <a href="https://en.cppreference.com/w/c" title="C docs"><img width="46" height="46" src="https://img.icons8.com/fluency/48/c-programming.png" alt="C" title="C"></a>
-  <a href="https://docs.python.org/3/" title="Python docs"><img width="46" height="46" src="https://img.icons8.com/fluency/48/python.png" alt="Python" title="Python"></a>
-  <a href="https://dev.java/learn/" title="Java docs"><img width="46" height="46" src="https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png" alt="Java" title="Java"></a>
-  <a href="https://www.php.net/docs.php" title="PHP docs"><img width="46" height="46" src="https://img.icons8.com/officel/80/php-logo.png" alt="PHP" title="PHP"></a>
-  <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML5 docs"><img width="46" height="46" src="https://img.icons8.com/color/48/html-5--v1.png" alt="HTML5" title="HTML5"></a>
-  <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS3 docs"><img width="46" height="46" src="https://img.icons8.com/color/48/css3.png" alt="CSS3" title="CSS3"></a>
-  <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript docs"><img width="46" height="46" src="https://img.icons8.com/color/48/javascript--v1.png" alt="JavaScript" title="JavaScript"></a>
-</p>
-</details>
-<details>
-<summary><b>Frameworks &amp; Libraries</b> (2)</summary>
-<br>
-<p>
-  <a href="https://flask.palletsprojects.com/" title="Flask docs"><img width="46" height="46" src="https://img.icons8.com/nolan/64/flask.png" alt="Flask" title="Flask"></a>
-  <a href="https://react.dev/" title="React docs"><img width="46" height="46" src="https://img.icons8.com/officel/80/react.png" alt="React" title="React"></a>
-</p>
-</details>
-<details>
-<summary><b>Database</b> (1)</summary>
-<br>
-<p>
-  <a href="https://dev.mysql.com/doc/" title="MySQL docs"><img width="46" height="46" src="https://img.icons8.com/color/48/mysql-logo.png" alt="MySQL" title="MySQL"></a>
-</p>
-</details>
-<details>
-<summary><b>Version Control &amp; Collaboration</b> (2)</summary>
-<br>
-<p>
-  <a href="https://git-scm.com/doc" title="Git docs"><img width="46" height="46" src="https://img.icons8.com/color/48/git.png" alt="Git" title="Git"></a>
-  <a href="https://docs.github.com/" title="GitHub docs"><img width="46" height="46" src="https://img.icons8.com/fluency/48/github.png" alt="GitHub" title="GitHub"></a>
-</p>
-</details>
-<details>
-<summary><b>Development Environments</b> (2)</summary>
-<br>
-<p>
-  <a href="https://code.visualstudio.com/docs" title="VS Code docs"><img width="46" height="46" src="https://img.icons8.com/color/48/visual-studio-code-2019.png" alt="VS Code" title="VS Code"></a>
-  <a href="https://www.jetbrains.com/help/idea/" title="IntelliJ IDEA docs"><img width="46" height="46" src="https://img.icons8.com/fluency/48/intellij-idea.png" alt="IntelliJ IDEA" title="IntelliJ IDEA"></a>
-</p>
-</details>
-<details>
-<summary><b>Design &amp; Prototyping</b> (2)</summary>
-<br>
-<p>
-  <a href="https://help.figma.com/" title="Figma docs"><img width="46" height="46" src="https://img.icons8.com/color/48/figma--v1.png" alt="Figma" title="Figma"></a>
-  <a href="https://www.canva.com/help/" title="Canva docs"><img width="46" height="46" src="https://img.icons8.com/fluency/48/canva.png" alt="Canva" title="Canva"></a>
-</p>
+
+| Project | What it is |
+| --- | --- |
+| [VRUKSHA](https://github.com/Mogith-Code/vruksha) | Website for a Leo Club tree planting project ([live](https://vruksha-susl.netlify.app)) |
+| [TeleGuard](https://github.com/Mogith-Code/TeleGuard) | Telecom complaint and outage desk with five portals |
+| [Calculator](https://github.com/Mogith-Code/Calculator) | Scientific calculator in plain JavaScript |
+| [Portfolio](https://github.com/Mogith-Code/Portfolio) | My first portfolio page |
+
 </details>
 
-## Currently learning
+## Tools I use
 
-<p align="center">
-  <a href="https://flask.palletsprojects.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/learning-flask-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/learning-flask-light.svg"><img src="assets/learning-flask-dark.svg" alt="Learning Flask: Python web development" width="270"></picture></a>
-  <a href="https://www.php.net/docs.php"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/learning-php-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/learning-php-light.svg"><img src="assets/learning-php-dark.svg" alt="Learning PHP: Backend development" width="270"></picture></a>
-  <a href="https://developer.mozilla.org/docs/Web/JavaScript"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/learning-javascript-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/learning-javascript-light.svg"><img src="assets/learning-javascript-dark.svg" alt="Learning JavaScript: Advanced frontend techniques" width="270"></picture></a>
-</p>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/keys-still.webp"><img src="assets/3d/keys.webp" alt="A 3D keyboard with keys pressing in a wave: Flutter, Dart, React, TypeScript, JavaScript, HTML, CSS, Python, FastAPI, Node.js, Express, Firebase, Docker, PostgreSQL, MySQL, Redis, Figma, Canva, Power BI and Git" width="100%"></picture>
 
-## Connect with me
+<details>
+<summary><b>What I use them for</b></summary>
+<br>
 
-<p align="center">
-  <a href="http://www.linkedin.com/in/mogith-chandrakumar"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mogith2002@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://www.hackerrank.com/profile/mojithkumar04"><img src="https://img.shields.io/badge/-HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" alt="HackerRank"></a>
-  <a href="https://leetcode.com/u/Mogith_Hack/"><img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode"></a>
-  <a href="https://www.sololearn.com/profile/34503905/?ref=app"><img src="https://img.shields.io/badge/-Sololearn-3a464b?style=for-the-badge&logo=Sololearn&logoColor=white" alt="Sololearn"></a>
-</p>
+| | |
+| --- | --- |
+| **Mobile** | Flutter, Dart |
+| **Web** | React, TypeScript, JavaScript, HTML, CSS |
+| **Backend** | Python, FastAPI, Node.js, Express |
+| **Data and cloud** | PostgreSQL, MySQL, Redis, Firebase, Docker |
+| **Design and reports** | Figma, Canva, Power BI |
 
-<p align="center"><i>Thanks for visiting my profile! Let's connect and build something amazing together.</i></p>
+</details>
+
+## Awards
+
+<table>
+<tr>
+<td width="42%"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/trophy-still.webp"><img src="assets/3d/trophy.webp" alt="A gold 3D trophy turning under falling confetti" width="100%"></picture></td>
+<td valign="middle">
+
+**1st Runner-Up, UI/UX**<br>NEXUS 2026, for REPLATE
+
+**Outstanding UI/UX Design Award and Finalist**<br>Code with WIE 2026, for SmartQ
+
+**Finalist**<br>CodeArena'26, for Telecom-Fix
+
+**Finalist, University Category**<br>J'PuraXtreme 3.0
+
+**Quarter-finalist**<br>IEEE Innovation Nation Sri Lanka 2026, for SyncRide
+
+**Top 20 team**<br>CryptX 2.0 Designathon
+
+</td>
+</tr>
+</table>
+
+<sub>All won with Team Creonyx.</sub>
+
+## Say hello
+
+<a href="mailto:mogithwork@gmail.com?subject=Hello%20Mogith"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/3d/hello-still.webp"><img src="assets/3d/hello.webp" alt="A 3D envelope opens beside the words Say hello. Click to send me an email" width="100%"></picture></a>
+
+<div align="center">
+
+I'm looking for a software engineering internship.
+
+<b><a href="mailto:mogithwork@gmail.com?subject=Hello%20Mogith">mogithwork@gmail.com</a></b> ·
+<a href="https://www.linkedin.com/in/mogith-chandrakumar/">LinkedIn</a> ·
+<a href="https://www.hackerrank.com/profile/mojithkumar04">HackerRank</a> ·
+<a href="https://leetcode.com/u/Mogith_Hack/">LeetCode</a> ·
+<a href="https://www.sololearn.com/profile/34503905/">SoloLearn</a>
+
+</div>
